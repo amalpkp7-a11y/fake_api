@@ -1,0 +1,178 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "title": "Drive System & Chain Parts",
+      "products": [
+        {
+          "id": 101,
+          "name": "Gold Drive Chain",
+          "price": 35,
+          "stock": 20
+        },
+        {
+          "id": 102,
+          "name": "Steel Sprocket Set",
+          "price": 45,
+          "stock": 15
+        },
+        {
+          "id": 103,
+          "name": "Chain Guide Roller",
+          "price": 18,
+          "stock": 25
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Wheels & Tires",
+      "products": [
+        {
+          "id": 201,
+          "name": "Front Spoked Wheel",
+          "price": 120,
+          "stock": 10
+        },
+        {
+          "id": 202,
+          "name": "Rear Dirt Tire",
+          "price": 65,
+          "stock": 12
+        },
+        {
+          "id": 203,
+          "name": "Alloy Rim",
+          "price": 90,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Brake System Components",
+      "products": [
+        {
+          "id": 301,
+          "name": "Hydraulic Brake Caliper",
+          "price": 75,
+          "stock": 14
+        },
+        {
+          "id": 302,
+          "name": "Brake Disc Rotor",
+          "price": 55,
+          "stock": 18
+        },
+        {
+          "id": 303,
+          "name": "Brake Hose Line",
+          "price": 22,
+          "stock": 30
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Control Cables",
+      "products": [
+        {
+          "id": 401,
+          "name": "Throttle Cable",
+          "price": 18,
+          "stock": 35
+        },
+        {
+          "id": 402,
+          "name": "Clutch Cable",
+          "price": 20,
+          "stock": 28
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Exhaust System Parts",
+      "products": [
+        {
+          "id": 501,
+          "name": "Performance Exhaust Muffler",
+          "price": 150,
+          "stock": 7
+        },
+        {
+          "id": 502,
+          "name": "Exhaust Pipe Header",
+          "price": 110,
+          "stock": 6
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Handlebar Control",
+      "products": [
+        {
+          "id": 601,
+          "name": "Aluminum Brake Lever",
+          "price": 25,
+          "stock": 22
+        },
+        {
+          "id": 602,
+          "name": "Clutch Lever",
+          "price": 24,
+          "stock": 20
+        },
+        {
+          "id": 603,
+          "name": "Handlebar Grip Set",
+          "price": 15,
+          "stock": 40
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Electrical System",
+      "products": [
+        {
+          "id": 701,
+          "name": "Ignition Coil",
+          "price": 40,
+          "stock": 18
+        },
+        {
+          "id": 702,
+          "name": "Spark Plug",
+          "price": 10,
+          "stock": 60
+        },
+        {
+          "id": 703,
+          "name": "Wiring Harness",
+          "price": 55,
+          "stock": 10
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Universal ATV Parts",
+      "products": [
+        {
+          "id": 801,
+          "name": "Universal Fuel Cap",
+          "price": 12,
+          "stock": 50
+        },
+        {
+          "id": 802,
+          "name": "Oil Filter",
+          "price": 14,
+          "stock": 45
+        }
+      ]
+    }
+  ]
+}
